@@ -1,4 +1,0 @@
-Press fork on this repo, then wait for GitHub to fork.
-Download Github Assistant and select your forked repo to clone. Open the folder, and open "languages", duplicate the "en_us.json" file, and rename your duplicated file to your shortcode. Edit this file with the English translations and change the translation to what you desire. Once every line is complete, save and exit, open the GitHub assistant, type in a valid commit name, press commit.
-Then press "View in Github", press Pull Requests, select "new" and type in what you changed/added.
-Pressing create pull request will generate the PR, give the page 30+ seconds, then reload and follow the prompts of the bots such as the CLAassistant and ensure all checks are passed. A maintainer will review it.
